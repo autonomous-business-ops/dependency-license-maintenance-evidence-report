@@ -1,0 +1,29 @@
+{
+  "name": "dependency-license-maintenance-evidence-report",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline deterministic package-lock evidence for declared or missing license fields and explicitly unavailable maintenance evidence.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/autonomous-business-ops/dependency-license-maintenance-evidence-report.git"
+  },
+  "homepage": "https://github.com/autonomous-business-ops/dependency-license-maintenance-evidence-report#readme",
+  "bugs": {
+    "url": "https://github.com/autonomous-business-ops/dependency-license-maintenance-evidence-report/issues"
+  },
+  "bin": {
+    "dependency-evidence": "src/cli.mjs"
+  },
+  "files": [
+    "src/",
+    "test/"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
